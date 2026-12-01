@@ -1,0 +1,17 @@
+{
+  "name": "stale-project-clean-up",
+  "version": "1.0.0",
+  "description": "Clean up node_modules folders for projects that have not been used recently.",
+  "main": "clean-node-modules.js",
+  "bin": {
+    "clean-node-modules": "clean-node-modules.js"
+  },
+  "scripts": {
+    "clean": "node clean-node-modules.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "private": true
+}
